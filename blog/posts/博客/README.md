@@ -1,6 +1,7 @@
 ---
 title: 博客
 index: false
+article: false
 icon: code
 ---
 

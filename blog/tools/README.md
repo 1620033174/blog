@@ -1,6 +1,7 @@
 ---
 title: 工具箱
 index: false
+article: false
 ---
 
 # 工具箱

@@ -1,6 +1,7 @@
 ---
 title: 文章归档
 index: false
+article: false
 ---
 
 # 文章归档
